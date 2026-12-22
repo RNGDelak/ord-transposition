@@ -1,6 +1,6 @@
 # About this project
 
-im dreaming about converting ordinal between system smoothly but yep, it seems impossible OH OH IT POSSIBLE NOW CHECK CHECK [THIS](https://github.com/RNGDelak/ord-transposition/blob/main/alogrithm.md)
+im dreaming about converting ordinal between system smoothly but yep, it mathematically impossible to do it with abitary system
 
 ## Links
 
